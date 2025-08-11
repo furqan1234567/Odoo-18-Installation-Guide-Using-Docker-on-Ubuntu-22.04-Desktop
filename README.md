@@ -52,7 +52,7 @@ Paste the following content:
 
 ```
 [options]
-admin_passwd = admin18
+admin_passwd = admin
 db_host = db
 db_port = 5432
 db_user = odoo
